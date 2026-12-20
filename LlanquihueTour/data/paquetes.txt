@@ -1,0 +1,4 @@
+PK01;Navegacion Lago Llanquihue;Lacustre;45000;4
+PK02;Ruta Gastronomica Frutillar;Gastronomico;65000;6
+PK03;Trekking Volcan Osorno;Excursion;55000;8
+PK04;Circuito Cultural Iglesias;Cultural;38000;5

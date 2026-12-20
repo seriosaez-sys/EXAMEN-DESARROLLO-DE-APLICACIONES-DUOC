@@ -1,0 +1,4 @@
+CLIENTE;18456789-2;Camila Soto;camila.soto@email.cl;Av. Vicente Perez Rosales 120;Llanquihue;Frecuente
+CLIENTE;15234876-K;Rodrigo Muñoz;rodrigo.m@email.cl;Calle Techado 45;Puerto Varas;Nuevo
+GUIA;16789123-4;Matias Paredes;matias.guia@llanquihuetour.cl;Los Aromos 310;Llanquihue;Ingles/Aleman
+PROVEEDOR;76543210-9;Lago Sur Transporte;contacto@lagosur.cl;Ruta 5 Sur Km 1005;Puerto Montt;Transporte Lacustre
